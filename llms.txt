@@ -1,0 +1,31 @@
+# Leptozan Review Guide
+
+> Independent, affiliate-funded reference site covering Leptozan, a natural mineral supplement for weight management. Not the manufacturer or seller. Facts checked 8 December 2026.
+
+## Key facts
+- Format: capsules, 60 per bottle; official serving 2 capsules daily with water.
+- No allergen list; vendor-stated vegan, gluten-free, stimulant-free.
+- Sold exclusively online through the official website; checkout via BuyGoods.
+- Refunds: 90 days from shipping; all bottles returned at the buyer's cost.
+- No clinical trial of the finished product was found; a cited weight result is unverified.
+- The official homepage and order page list different ingredients.
+- Label lines (per serving): Ionic Magnesium; Ionic Potassium; Ionic Zinc; Ionic Chromium; Ionic Selenium; Natural Calcium & Chloride
+- Prices per order page: 2 Bottles $79/bottle, total $158 ($9.95 shipping), 6 Bottles $49/bottle, total $294 (Free shipping included (vendor offer)), 3 Bottles $69/bottle, total $207 (Free shipping included (vendor offer))
+- Seller guarantee: 90 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://leptozan-co.vercel.app/): overview and product information
+- [Benefits](https://leptozan-co.vercel.app/#benefits)
+- [How It Works](https://leptozan-co.vercel.app/#how-it-works)
+- [Ingredients](https://leptozan-co.vercel.app/#ingredients)
+- [Comparison](https://leptozan-co.vercel.app/#comparison)
+- [Pricing](https://leptozan-co.vercel.app/#pricing)
+- [FAQ](https://leptozan-co.vercel.app/#faqs)
+- [Sources](https://leptozan-co.vercel.app/#sources): educational resources
+- [Privacy Policy](https://leptozan-co.vercel.app/privacy-policy/)
+- [Terms of Use](https://leptozan-co.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://leptozan-co.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://leptozan-co.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://leptozan-co.vercel.app/shipping-policy/)
+- [Refund Policy](https://leptozan-co.vercel.app/refund-policy/)
